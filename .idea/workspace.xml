@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7efafc0e-6e16-4622-9583-8ffd7ea70fba" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../Ai-main/Ai-main/.idea/Ai-main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Demo-master (3)/Demo-master/Demo1/Demo1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Demo-master/Demo-master.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Demo-master/Demo-master/Demo1/Demo1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Hibernate-Ai-main (1)/.idea/Hibernate-Ai-main (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/New-folder-main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Demo02/src/main/java/com/hibernate/entity/PrimaryKey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSys/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSys/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSys/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSys/StudentEnrollmentSys.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSys/src/com/jdbc/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/StudentEnrollmentSystem2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/Enums/CourseType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/Enums/Gender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/Enums/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/connection/DBConnectionUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/dto/StudentDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/exception/DuplicateStudentEception.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/exception/StudentNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/main/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/repository/Impl/StudentRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/repository/StudentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/service/Impl/StudentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentEnrollmentSystem2/src/util/InputUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/config/DatabaseConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/config/PropertiesConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/dto/StudentDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/enums/CourseType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/enums/Gender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/enums/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/exception/DuplicateStudentException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/exception/InternalServiceException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/exception/StudentNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/repository/Impl/StudentRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Com/hibernate/repository/StudentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Main/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Service/Impl/StudentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Util/InputUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Util/MapperUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/hibernate.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/messages.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../SpringTemplate-master/SpringTemplate-master/demo3/demo3.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Student-_Management_Springboot-main/Student-_Management_Springboot-main/.idea/Student-_Management_Springboot-main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Student-project-master/.idea/Student-project-master.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master (1)/Template-master/Template/src/main/java/com/hibernate/dto/PetDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master/.idea/Template-master.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master/Template-master/Demo2/Demo2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master/Template-master/Demo2/JDBC task2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master/Template-master/Demo2/bin/Demo2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../Template-master/Template-master/Demo2/src/com/jdbc/util/Inpututil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../hibernate-Student-master/hibernate-Student-master/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/.idea/temp2-main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Bus ticket booking system/BusBookingSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Bus ticket booking system/Busticketbookingsystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/BusBookingSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/src/com/BusBookingSystem/BookingSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/src/com/BusBookingSystem/Bus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/src/com/BusBookingSystem/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/src/com/BusBookingSystem/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/BusBookingSystem/src/com/BusBookingSystem/Ticket.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Busticketbookingsystem/Busticketbookingsystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo1/Demo1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo1/src/Twosumshort.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo1/src/main/java/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Demo1/src/main/java/office.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Hibernate1/src/main/java/com/hibernate/DataBaseConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Hibernate1/src/main/java/com/hibernate/PropertiesConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Hibernate1/src/main/java/com/hibernate/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Hibernate1/src/main/java/org/example/Hibernate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Hibernate1/src/main/resources/Hibernate.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/.idea/libraries/mysql_connector_j_9_7_0.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/JDBC task2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/DButil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/Service.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/inputUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC task2/src/com/jdbc/task/serviceimpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/JDBC.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/DButil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/Demo2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/Demo3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/JDBC/src/com/example/jdbc/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/StudentEnrollmentSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/Connection/DBUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/dto/StudentDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/enums/CourseType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/enums/Gender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/enums/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/exception/DuplicateStudentException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/exception/StudentNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/main/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/repository/Impl/StudentRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/repository/StudentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/com/jdbc/util/InputUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/service/Impl/StudentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/StudentEnrollmentSystem/src/service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/Taxibookingsystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/src/com/taxibookingsystem/Booking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/src/com/taxibookingsystem/Bookingsystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/src/com/taxibookingsystem/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/src/com/taxibookingsystem/Taxi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/Taxibookingsystem/src/com/taxibookingsystem/customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/assignment.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/HashSet1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/HashSet2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/HashSet3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/HashSet4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/List1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/List2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/List3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/List4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/Map1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/assignment/src/Map2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/demo project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/Laptop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/hashmap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/lap1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/sorting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/task1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/demo project/src/task2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/ecapsulation/ecapsulation.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/ecapsulation/src/tamilnadu/chennai/java/branchhotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/ecapsulation/src/tamilnadu/chennai/java/collegerules.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/ecapsulation/src/tamilnadu/chennai/java/hotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/hibernate2/src/main/resources/hibernate.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/interface/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/interface/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../temp2-main/temp2-main/interface/src/collegerules.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../uvais-hibernate-main/.idea/uvais-hibernate-main.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Exception" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3G8lQiPSlD0XZ8Msvr2i4j5tL33" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/sasikumarnelavala/Downloads/New-folder-main/New-folder-main/StudentEnrollmentSystemHibernate/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7efafc0e-6e16-4622-9583-8ffd7ea70fba" name="Changes" comment="" />
+      <created>1783361070386</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783361070386</updated>
+    </task>
+    <servers />
+  </component>
+</project>
